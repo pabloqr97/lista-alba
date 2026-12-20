@@ -328,7 +328,7 @@ function card(i,n){
 }
 
 /* ——— Modo regalo: quién regala qué (Apps Script propio de esta lista) ——— */
-const CLAIMS_URL="";
+const CLAIMS_URL="https://script.google.com/macros/s/AKfycbxAHDo4GKcMQaNJBq2KWf8otGkkT_DcXAamOCaq0iRE96xKrL-m2Xwt-PfTFhqn_nLXYg/exec";
 let giftOn=false,claims={},claimsReady=false;
 const store={get:k=>{try{return localStorage.getItem(k)||""}catch(e){return""}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 giftOn=store.get("albaGiftOn")==="1";
